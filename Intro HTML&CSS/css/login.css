@@ -1,0 +1,109 @@
+    .layout {
+    display: flex;
+    height: 100vh;
+    }
+        .text
+    {
+        color: rgb(170, 170, 170);
+    }
+    .logo {
+    font-family:Arial;
+    font-style: normal;   
+    flex: 1;
+    background: #1e5eff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+
+    .login {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;  
+    padding: 40px;
+    }
+    form
+    {
+        width: 100%;
+        max-width: 350px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    h2
+    {
+        font-family: Arial;
+        color: #3030af;
+    }
+    .mailtext
+    {
+        font-family:Arial;
+        font-style: normal;
+        font-weight: bold;
+        color: #3030af;
+    }
+    .passwordtext
+    {
+        font-family:Arial ;
+        font-style: normal;
+        font-weight: bold;
+        color: #3030af; 
+    }   
+    .forgot
+    {
+        width: 100%;
+        text-align: end;
+        color: #177cff
+    }
+    .btn
+    {
+        width: 150px;
+        height: 40px ;
+        color: white;
+        background-color: #177cff;
+        align-self: flex-start;
+        border-radius: 8px;
+    }
+    input
+    {
+        display: flex;
+        align-items: center;
+        align-content: center;
+        justify-content:center;
+        width: 100%;
+        box-sizing: border-box;
+        height: 35px;
+    }
+    footer
+    {   
+        color: rgb(118, 117, 117);
+    }
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .logo {
+    display: none;
+  }
+  .login {
+    flex: none;
+    width: 100%;
+    padding: 20px;
+  }
+  footer
+  {
+    align-self: center;
+    justify-content: center
+  }
+  .btn {
+    width: 100%;
+    align-self: center;
+  }
+
+}

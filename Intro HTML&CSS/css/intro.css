@@ -1,0 +1,75 @@
+body{
+    background-color: rgb(234, 195, 193);
+}
+header{
+    max-width: 1024px;
+    border: 1px solid red;
+    margin: 0 auto;
+}
+#logo{
+
+}
+main{
+    max-width: 1024px;
+    margin: 0 auto;
+    border: 1px solid green;
+}
+h1{
+
+}
+h2{
+
+}
+.product-container{
+
+}
+.product{
+    width: 100%;;
+    
+}
+.product h3{
+    
+}
+.product img{
+    max-width: 150px;
+    
+}
+.product p{
+    
+}
+footer{
+    background: #000;
+    color: #fff;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+footer p{
+ Color: #fff;   
+}
+
+@media (min-width: 568px){
+    .product 
+    {
+        width: 100%;
+        background-color:aquamarine ;
+    }
+}
+    
+@media (min-width: 480px){
+    .product 
+    {
+        width: 45%;
+        background-color:lemonchiffon;
+        
+    }
+}
+
+
+    @media (min-width: 1024px){
+    .product 
+    {
+        width: 45%;
+        background-color:rgb(240, 217, 11);
+        
+    }
+}
